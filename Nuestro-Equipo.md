@@ -1,1 +1,1 @@
-Equipo de trabajo
+Gabriel J. Zapata nuestro líder de activos, ingeniero de sistemas, actualmente me desempeñó como consultor y emprendedor.
