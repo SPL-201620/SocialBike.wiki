@@ -5,7 +5,7 @@
 
 * Javier Sanchez: Líder del grupo, Líder de la Arquitectura
 
-* [[Gabriel J. Zapata]]: Líder del desarrollo de activos
+* [[Gabriel J. Zapata]]: [[Líder del desarrollo de activos]]
 
 * Alvaro Alonso: Líder del desarrollo de productos
 
