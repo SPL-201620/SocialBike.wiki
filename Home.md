@@ -44,7 +44,7 @@ Estudiante de MISO de la Universidad de los Andes, egresado de Ingeniería de Si
 - Organizar reuniones donde se hable del avance y problemas encontrados del proyecto.
 - Encontrar soluciones de arquitectura y software que ayuden el desarrollo del proyecto.
 
-### [[Gabriel J. Zapata]]: [[Líder del desarrollo de activos]]
+### [[Gabriel J. Zapata]]
 
 #### Roles
 
