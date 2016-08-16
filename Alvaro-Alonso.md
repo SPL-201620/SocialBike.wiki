@@ -2,7 +2,7 @@
 
 # Alvaro Alonso
 
-Ingeniero de Sistemas de la Escuela Colombiana de Ingeniería, Consultor para industrias de Telecomunicaciones y Banca en las áreas de CRM, Aprovisionamiento y Facturación.
+Ingeniero de Sistemas de la Universidad del Norte en Barranquilla. Consultor SAP Certificado en Módulos FI-CO (Finanzas y Costos).
 
 # Líder de Producto
 
