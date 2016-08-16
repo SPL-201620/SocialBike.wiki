@@ -1,0 +1,1 @@
+Alvaro Alonso. Rol dentro del Proyecto. Líder de Producto. Actividades principales : 1. Garant
