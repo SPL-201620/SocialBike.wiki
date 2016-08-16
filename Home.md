@@ -46,12 +46,6 @@ Estudiante de MISO de la Universidad de los Andes, egresado de Ingeniería de Si
 
 ### [[Gabriel J. Zapata]]
 
-#### Roles
-
-- Lide de Desarrollo de Activos.
-
-#### Responsabilidades
-
 ### Alvaro Alonso
 
 ![Photo](http://link)
