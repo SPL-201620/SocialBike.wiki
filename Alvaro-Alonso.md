@@ -1,1 +1,1 @@
-Alvaro Alonso. Rol dentro del Proyecto. Líder de Producto. Actividades principales : 1. Garant
+Alvaro Alonso. Rol dentro del Proyecto. Líder de Producto. Actividades principales : 1. Velar por la máxima reutilización de artefactos de la línea y 2. Identificar problemas con la reutilización de los artefactos
