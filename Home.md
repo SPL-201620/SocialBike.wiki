@@ -33,8 +33,6 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 
 ### [[Alvaro Alonso]]
 
-![Photo](http://link)
-
 ## Metodologia de desarrollo
 Se utilizara Scrum como metodologia base de desarrollo ya que nos permite planear sprints basados en un backlog de tareas que se puede ir modificando dependiendo de las circunstancias presentadas, con la utilizacion de un [kanban board](https://trello.com/socialbike).
 
