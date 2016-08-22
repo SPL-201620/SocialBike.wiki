@@ -23,7 +23,7 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 
 - Ganar [[experiencia y logros]] a través de los recorridos e interacciones que realices. 
 - Compite contra otros usuario.
-- Red de talleres mecánicos y de servicios para bicicletas.
+- Red de [[talleres mecánicos y de servicios]] para bicicletas.
 
 ## Integrantes
 
