@@ -21,7 +21,7 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 
 ### Funcionalidades Premium
 
-- Ganar experiencia y logros a través de los recorridos e interacciones que realices. 
+- Ganar [[experiencia y logros]] a través de los recorridos e interacciones que realices. 
 - Compite contra otros usuario.
 - Red de mecánicos y parqueaderos para bicicletas.
 
