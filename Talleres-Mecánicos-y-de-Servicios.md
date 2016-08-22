@@ -8,4 +8,4 @@ Teniendo estos sitios registrados un ciclista puede buscar dentro de un rango de
 - Servicios de salud
 - Parqueaderos
 
-Si al realizar una búsqueda se llega a hacer un match con el proveedor mas cercano que tenga servicio en ese horario y se le muestra al ciclista teléfono y ruta a seguir.
+Si al realizar una búsqueda se llega a hacer un match con el proveedor mas cercano que tenga servicio en ese horario, se le muestra al ciclista teléfono y ruta a seguir.
