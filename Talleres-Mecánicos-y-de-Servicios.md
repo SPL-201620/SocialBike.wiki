@@ -6,5 +6,6 @@ De forma que un ciclista cuando tiene un percance define el percance de una list
 
 - Mecánicos
 - Servicios de salud
+- Parqueaderos
 
 Si al realizar una búsqueda se llega a hacer un match con el proveedor mas cercano que tenga servicio en ese horario y se le muestra al ciclista teléfono y ruta a seguir.
