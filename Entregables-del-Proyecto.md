@@ -1,1 +1,0 @@
-[Entregables](https://github.com/SPL-201620/SocialBike/tree/master/entregables)
