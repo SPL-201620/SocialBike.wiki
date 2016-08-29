@@ -1,4 +1,4 @@
-#Experiencia y Logors
+#Experiencia y Logros
 
 Un ciclista puede llegar del nivel 1 al 10, cada nivel tiene un conjunto de actividades que son de 3 tipos
 
