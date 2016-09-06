@@ -3,9 +3,9 @@
 Los siguientes documentos están en la página de entregables:
 
 ## Entrega 6 de Septiembre de 2016:
-* [[Matriz de Subsistemas | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Matriz%20de%20subsistemas.pptx]] : Contiene los sistemas y sub-sistemas para los clientes Básico, Avanzado, Premium 
-* [[Diagrama de Casos de Uso | https://github.com/SPL-201620/SocialBike/blob/master/entregables/SocialBikeDiagramaCU.pdf]]: Contiene las mejoras a las observaciones dadas en clase como Kernel, Optional etc. [[Ir a genmymodel | https://app.genmymodel.com/edit/_2ITNMF_aEeaQWYccf8TWlQ#]]
-* [[Diagrama de Clases | https://github.com/SPL-201620/SocialBike/blob/master/entregables/SocialBikeDiagramaClase.pdf]]: Contiene las mejoras a las observaciones dadas en clase y la alineación del modelo con el diagrama de componentes. [[Ir a genmymodel | https://app.genmymodel.com/edit/_2ITNMF_aEeaQWYccf8TWlQ#]]
+* [[Matriz de Subsistemas | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Matriz%20de%20subsistemas.pdf]] : Contiene los sistemas y sub-sistemas para los clientes Básico, Avanzado, Premium 
+* [[Diagrama de Casos de Uso | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Diagrama%20de%20Casos%20de%20Uso.pdf]]: Contiene las mejoras a las observaciones dadas en clase como Kernel, Optional etc. [[Ir a genmymodel | https://app.genmymodel.com/edit/_2ITNMF_aEeaQWYccf8TWlQ#]]
+* [[Diagrama de Clases | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Diagrama%20de%20Clases.pdf]]: Contiene las mejoras a las observaciones dadas en clase y la alineación del modelo con el diagrama de componentes. [[Ir a genmymodel | https://app.genmymodel.com/edit/_2ITNMF_aEeaQWYccf8TWlQ#]]
 
 ## Entregas Anteriores:
 * [[Diagrama de Componentes | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Diagrama%20de%20Componentes.pdf]]
