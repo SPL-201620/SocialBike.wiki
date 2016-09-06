@@ -2,18 +2,6 @@
 
 ![](https://)
 
-# Alvaro Alonso
-
-Ingeniero de Sistemas de la Universidad del Norte en Barranquilla. Consultor SAP Certificado en Módulos FI-CO (Finanzas y Costos).
-
-# Líder de Producto
-
-## Metas y Responsabilidades:
-
-- Velar por la máxima re-utilización de artefactos de la línea.
-
-- Identificar problemas con la re-utilización de los artefactos
-
 # Gabriel J. Zapata
 
 Ingeniero de Sistemas de la Escuela Colombiana de Ingeniería, Consultor para industrias de Telecomunicaciones y Banca en las áreas de CRM, Aprovisionamiento y Facturación.
@@ -48,3 +36,16 @@ Estudiante de MISO de la Universidad de los Andes, egresado de Ingeniería de Si
 - Liderar la planeación y el seguimiento del proyecto.
 - Organizar reuniones donde se hable del avance y problemas encontrados del proyecto.
 - Encontrar soluciones de arquitectura y software que ayuden el desarrollo del proyecto.
+
+# Alvaro Alonso
+
+Ingeniero de Sistemas de la Universidad del Norte en Barranquilla. Consultor SAP Certificado en Módulos FI-CO (Finanzas y Costos).
+
+# Líder de Producto
+
+## Metas y Responsabilidades:
+
+- Velar por la máxima re-utilización de artefactos de la línea.
+
+- Identificar problemas con la re-utilización de los artefactos
+
