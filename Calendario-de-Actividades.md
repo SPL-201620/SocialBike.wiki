@@ -1,5 +1,3 @@
-# Calendario de Actividades
-
 ## Sprint 0 (09/08 - 23/08)
 
 - Documentación
