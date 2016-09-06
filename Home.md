@@ -26,12 +26,13 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 - Red de [[talleres mecánicos y de servicios]] para bicicletas.
 
 ## Integrantes
+[[Alvaro Alonso]]
 
 ### [[Javier Sanchez]]
 
 ### [[Gabriel J. Zapata]]
 
-### [[Alvaro Alonso]]
+
 
 ## [[Metodología de Desarrollo]]
 
