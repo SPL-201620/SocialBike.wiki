@@ -1,5 +1,3 @@
-# Entregables documentales SocialBike por BikeSolutions
-
 Los siguientes documentos están en la página de entregables:
 
 ## Entrega 6 de Septiembre de 2016:
