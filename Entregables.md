@@ -1,7 +1,7 @@
 Los siguientes documentos están en la página de entregables:
 
 ## Entrega 13 de Septiembre de 2016:
-* [[Diagrama de Variabilidad | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Diagrama%20de%20Variabilidad.JPG]]
+* [[Diagrama de Variabilidad | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Diagrama%20de%20Variabilidad.JPG]] : Contiene el diagrama de variabilidad de la aplicacion Social Bike.
 
 ## Entregas Anteriores:
 * [[Matriz de Subsistemas | https://github.com/SPL-201620/SocialBike/blob/master/entregables/Matriz%20de%20subsistemas.pdf]] : Contiene los sistemas y sub-sistemas para los clientes Básico, Avanzado, Premium 
