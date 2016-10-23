@@ -27,11 +27,11 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 
 ## Integrantes
 
-### [[Javier Sanchez]]
+- Javier Sanchez
 
-### [[Gabriel J. Zapata]]
+- Gabriel J. Zapata
 
-### [[Alvaro Alonso]]
+- Alvaro Alonso
 
 
 ## [[Metodología de Desarrollo]]
