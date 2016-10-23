@@ -31,6 +31,7 @@ SocialBike es un producto pensado en el ámbito social de genera la bicicleta, d
 
 ### [[Gabriel J. Zapata]]
 
+### [[Alvaro Alonso]]
 
 
 ## [[Metodología de Desarrollo]]
